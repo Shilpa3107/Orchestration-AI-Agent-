@@ -1,6 +1,7 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useActionState } from "react";
+import { useFormStatus } from "react-dom";
 import { Search, Info, Cpu, ChevronsRight, BrainCircuit, Activity, BarChart } from "lucide-react";
 import { searchAgentAction, type FormState } from "@/app/actions";
 import {
@@ -48,7 +49,7 @@ function SubmitButton() {
 }
 
 export default function Home() {
-  const [state, formAction] = useFormState(searchAgentAction, initialState);
+  const [state, formAction] = useActionState(searchAgentAction, initialState);
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-background p-4 sm:p-8">
