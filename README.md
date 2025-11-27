@@ -49,5 +49,4 @@ The `/public` directory contains all the necessary files to run the project as a
 4.  Select the `public` folder from this project's directory.
 
 The **CentrAlign AI Agent** extension will now be installed. You can click its icon in the Chrome toolbar to open the popup and interact with the agent.
-# Orchestration-AI-Agent-
-# Orchestration-AI-Agent-
+
