@@ -1,10 +1,4 @@
-echo "# Orchestration-AI-Agent-" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/Shilpa3107/Orchestration-AI-Agent-.git
-git push -u origin main# CentrAlign AI Agent: Chrome Extension & Web Simulation
+# CentrAlign AI Agent: Chrome Extension & Web Simulation
 
 This repository contains the source code for the **CentrAlign AI Agent**. The project is structured as a monorepo that includes two main components:
 
