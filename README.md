@@ -1,4 +1,10 @@
-# CentrAlign AI Agent: Chrome Extension & Web Simulation
+echo "# Orchestration-AI-Agent-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Shilpa3107/Orchestration-AI-Agent-.git
+git push -u origin main# CentrAlign AI Agent: Chrome Extension & Web Simulation
 
 This repository contains the source code for the **CentrAlign AI Agent**. The project is structured as a monorepo that includes two main components:
 
@@ -49,3 +55,4 @@ The `/public` directory contains all the necessary files to run the project as a
 4.  Select the `public` folder from this project's directory.
 
 The **CentrAlign AI Agent** extension will now be installed. You can click its icon in the Chrome toolbar to open the popup and interact with the agent.
+# Orchestration-AI-Agent-
